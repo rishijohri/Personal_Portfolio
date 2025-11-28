@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rishi Johri | Data Engineer & ML Enthusiast</title>
+    <meta name="description" content="Portfolio of Rishi Johri, Senior Data Engineer and Machine Learning Enthusiast.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <!-- <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script> Placeholder for FontAwesome, might need a real kit or CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <canvas id="bg-canvas"></canvas>
+
+    <nav class="navbar">
+        <div class="logo">RJ</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+    </nav>
+
+    <main>
+        <section id="hero">
+            <!-- Content injected by script.js -->
+        </section>
+
+        <section id="about">
+            <!-- Content injected by script.js -->
+        </section>
+
+        <section id="experience">
+            <!-- Content injected by script.js -->
+        </section>
+
+        <section id="projects">
+            <!-- Content injected by script.js -->
+        </section>
+
+        <section id="skills">
+            <!-- Content injected by script.js -->
+        </section>
+
+        <section id="contact">
+            <!-- Content injected by script.js -->
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rishi Johri. Built with <i class="fas fa-code"></i> and <i class="fas fa-brain"></i>.</p>
+    </footer>
+
+    <!-- Entry Overlay -->
+    <div id="entry-overlay">
+        <div class="entry-content">
+            <h1>Welcome to My World</h1>
+            <p>Choose your path</p>
+            <div class="entry-buttons">
+                <button id="btn-portfolio" class="btn btn-primary">View Portfolio</button>
+                <button id="btn-journey" class="btn btn-secondary">Start Journey</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Journey Mode Container -->
+    <div id="journey-container">
+        <canvas id="game-canvas"></canvas>
+        <div id="game-ui">
+            <button id="btn-jump-portfolio" class="btn-glass">Jump to Portfolio</button>
+            <div id="dialog-box">
+                <p id="dialog-text"></p>
+                <button id="dialog-next">Next</button>
+            </div>
+            <div id="controls">
+                <button id="btn-left" class="control-btn"><i class="fas fa-arrow-left"></i></button>
+                <button id="btn-right" class="control-btn"><i class="fas fa-arrow-right"></i></button>
+            </div>
+            <button id="btn-exit-journey" class="btn-sm">Exit Journey</button>
+        </div>
+    </div>
+
+    <!-- Project Details Modal -->
+    <div id="project-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2 id="modal-title">Project Title</h2>
+            <div id="modal-tech-stack" class="tech-stack"></div>
+            <p id="modal-description">Project Description</p>
+            <a href="#" id="modal-link" class="btn btn-primary">View Project</a>
+        </div>
+    </div>
+
+    <script src="data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
